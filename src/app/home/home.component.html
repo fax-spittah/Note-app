@@ -1,10 +1,16 @@
 <div class="container-trui content" (click)="hideList()">
-    <div class="col-2 left-side">
-        <div class="left-top">
+    <div class="col-2 left-side" [ngClass]="{ 'pane-collapsed': notebooksCollapsed }">
+        <div class="pane-header">
+            <span>Notebooks</span>
+            <button type="button" class="pane-toggle" (click)="toggleNotebooksPane($event)" [attr.aria-label]="notebooksCollapsed ? 'Expand notebooks' : 'Collapse notebooks'" [attr.title]="notebooksCollapsed ? 'Expand notebooks' : 'Collapse notebooks'">
+                {{ notebooksCollapsed ? '>' : '<' }}
+            </button>
+        </div>
+        <div class="left-top" *ngIf="!notebooksCollapsed">
             <div class="icon-text" (click)="getAllNotes(); allNotesActive()" [ngClass]="{ 'isActive': allNotesactive }"><img src="../../assets/images/allnotes.png" alt="all notes"/> <span>All notes</span></div>
             <a [routerLink]="'/bin'"><div class="icon-text"><img src="../../assets/images/bin.png" alt="bin"/> <span>Trash</span></div></a>
         </div>
-        <div class="left-bottom">
+        <div class="left-bottom" *ngIf="!notebooksCollapsed">
             <app-home-notebooks 
             [notebooksForChild]="notebooks"
             [activateNotebook]="notebookActivate()"
@@ -15,8 +21,14 @@
             ></app-home-notebooks>
         </div>
     </div>
-    <div class="col-3 middle">
-        <div class="middle-top">
+    <div class="col-3 middle" [ngClass]="{ 'pane-collapsed': notesCollapsed }">
+        <div class="pane-header">
+            <span>Notes</span>
+            <button type="button" class="pane-toggle" (click)="toggleNotesPane($event)" [attr.aria-label]="notesCollapsed ? 'Expand notes' : 'Collapse notes'" [attr.title]="notesCollapsed ? 'Expand notes' : 'Collapse notes'">
+                {{ notesCollapsed ? '>' : '<' }}
+            </button>
+        </div>
+        <div class="middle-top" *ngIf="!notesCollapsed">
             <h4><u>{{notesParentName | noteparentTitle}}</u></h4>
             <div class="newNote-sort">
                 <a [routerLink]="'/'" (click)="addNote()"><button class="btn btn-secondary">

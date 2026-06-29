@@ -1,17 +1,19 @@
 .navbar{
-    min-height: 45px;
+    min-height: 56px;
     font-size: 16px;
     display: flex;
     justify-content: space-between;
     gap: 12px;
-    padding: 0 12px;
+    padding: 0 16px;
     width: 100%;
 }
 
 .container-trui{
-    border-top: 1px solid black;
-    border-right: 1px solid black;
-    border-left: 1px solid black;
+    border: 1px solid var(--line);
+    border-bottom: 0;
+    border-radius: 12px 12px 0 0;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
 }
 
 img{
@@ -23,6 +25,19 @@ img{
     flex-direction: row;
     flex-wrap: wrap;
     gap: 6px 14px;
+}
+
+.nav-link {
+    border-radius: 999px;
+    color: var(--muted);
+    font-weight: 700;
+    padding: 8px 14px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--surface-muted);
+    color: var(--text);
 }
 
 @media (max-width: 480px) {

@@ -1,9 +1,9 @@
 .notes a{
     text-decoration: none;
-    color: black;
+    color: var(--text);
     display: block;
-    border-bottom: 1px solid #000000;
-    padding: 10px;
+    border-bottom: 1px solid var(--line);
+    padding: 12px 10px;
 }
 
 .notes-container {
@@ -21,7 +21,7 @@
     display: flex;
     align-items: center; 
     height: 100%;
-    border-bottom: 1px solid grey;
+    border-bottom: 1px solid var(--line);
 }
 
 .note{
@@ -32,7 +32,7 @@
 }
 
 .notes:hover{
-    background-color: rgb(255, 255, 255);
+    background-color: #fff;
 }
 
 .note-title{
@@ -45,7 +45,7 @@
     background-color: white;
     border-radius: 4px;
     padding: 10px;
-    box-shadow: 3px 3px 3px rgb(166, 166, 166);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.14);
 }
 
 .clicked-list ul{
@@ -64,8 +64,10 @@
 }
 
 .active-note {
-    background-color: rgb(212, 212, 212);
+    background-color: #eaf1ff;
+    color: var(--brand);
     font-weight: bold;
+    border-left: 3px solid var(--brand);
 }
 
 .nav-link{
