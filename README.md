@@ -1,27 +1,119 @@
-# NoteApp
+# Note App
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.2.
+A clean Angular notes app with notebooks, rich text editing, search, sorting, and a trash view. The app uses `db.json` as a local JSON Server database during development.
 
-## Development server
+## Tech Stack
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Angular 17
+- Bootstrap 5
+- Quill / ngx-quill
+- JSON Server for the local mock API
 
-## Code scaffolding
+## Requirements
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Node.js 18 or newer
+- npm
 
-## Build
+Check your versions:
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```bash
+node -v
+npm -v
+```
 
-## Running unit tests
+## Installation
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+From the project folder:
 
-## Running end-to-end tests
+```bash
+cd note-app
+npm install
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## Run the Database
 
-## Further help
+The services in this app call `http://localhost:3000`, so start JSON Server on port `3000`:
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npx json-server --watch db.json --port 3000
+```
+
+This exposes these local API endpoints:
+
+```text
+http://localhost:3000/notebooks
+http://localhost:3000/notes
+http://localhost:3000/deletedNotes
+```
+
+Keep this terminal running while using the app. Any notes, notebooks, or deleted items you create will be saved back into `db.json`.
+
+## Run the App
+
+Open a second terminal and start Angular:
+
+```bash
+npm start
+```
+
+Then visit:
+
+```text
+http://localhost:4200
+```
+
+## Useful Commands
+
+```bash
+npm start
+```
+
+Runs the app locally.
+
+```bash
+npm run build
+```
+
+Builds the production app into `dist/note-app`.
+
+```bash
+npm test
+```
+
+Runs the Angular unit tests.
+
+```bash
+npx json-server --watch db.json --port 3000
+```
+
+Runs the local database API.
+
+## Working With db.json
+
+`db.json` contains three main collections:
+
+- `notebooks`: notebook folders shown in the app
+- `notes`: active notes shown in Home and inside notebooks
+- `deletedNotes`: notes and notebooks moved to Trash
+
+You can reset the local app data by editing `db.json` directly, but keep the JSON structure valid. After manual edits, restart JSON Server so the API reloads the file cleanly.
+
+Example note shape:
+
+```json
+{
+  "id": "8145",
+  "notebookId": "",
+  "title": "Start",
+  "text": "<p>Your note content</p>",
+  "time": "2026-06-29T13:10:47.879Z",
+  "img": "src/assets/images/allnotes.png"
+}
+```
+
+## Development Notes
+
+- Run JSON Server before using the app, otherwise note and notebook requests will fail.
+- The Angular app runs on port `4200`.
+- The mock API runs on port `3000`.
+- Static images live in `src/assets/images`.

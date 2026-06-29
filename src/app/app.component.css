@@ -1,7 +1,14 @@
 .appWrapper{
     min-height: 100vh;
+    padding: 18px;
 }
 
 .clicked-list{
-    box-shadow: 3px 3px 3px gray;
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.14);
+}
+
+@media (max-width: 640px) {
+    .appWrapper {
+        padding: 10px;
+    }
 }

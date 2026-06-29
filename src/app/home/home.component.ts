@@ -52,6 +52,8 @@ export class HomeComponent {
   notesSearchContent: string = ""
   allNotesactive: boolean = false  
   notebookActivated: boolean = false
+  notebooksCollapsed: boolean = false
+  notesCollapsed: boolean = false
 
   constructor(private route: ActivatedRoute, private notebooksService: BookDBServiceService, private notesService: NotesDBServiceService){}
   private nextNoteId: number = 1;
@@ -379,6 +381,16 @@ export class HomeComponent {
 
   hideList() {
     this.showListFlag = false;
+  }
+
+  toggleNotebooksPane(event: MouseEvent): void {
+    event.stopPropagation();
+    this.notebooksCollapsed = !this.notebooksCollapsed;
+  }
+
+  toggleNotesPane(event: MouseEvent): void {
+    event.stopPropagation();
+    this.notesCollapsed = !this.notesCollapsed;
   }
 
 

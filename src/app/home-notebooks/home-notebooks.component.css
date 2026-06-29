@@ -1,7 +1,7 @@
 
 .notebooks:hover{
-    background-color: rgb(255, 255, 255);
-    color: black;
+    background-color: #fff;
+    color: var(--text);
 }
 
 img{
@@ -11,9 +11,11 @@ img{
 .notebooks{
     display: flex;
     align-items: center;
-    padding: 5px 15px;
+    padding: 10px 12px;
     gap: 10px;
     min-width: 0;
+    border-radius: var(--radius);
+    color: var(--muted);
 }
 
 .notebooks-container{
@@ -29,13 +31,17 @@ img{
 }
 
 .add-new:hover{
-    background-color: rgb(255, 255, 255);
+    background-color: #fff;
 }
 
 .add-new{
     display: flex;
     align-items: center;
-    padding: 5px 15px;
+    padding: 10px 12px;
+    border-radius: var(--radius);
+    color: var(--brand);
+    font-weight: 700;
+    cursor: pointer;
 }
 
 .add-new img{
@@ -55,7 +61,7 @@ img{
     background-color: white;
     border-radius: 4px;
     padding: 10px;
-    box-shadow: 3px 3px 3px rgb(166, 166, 166);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.14);
 }
 
 .clicked-list ul{
@@ -74,9 +80,10 @@ img{
 }
 
 .active-notebook {
-    background-color: rgb(212, 212, 212);
-    color: black;
+    background-color: #fff;
+    color: var(--text);
     font-weight: bold;
+    border-radius: var(--radius);
 }
 
 .notebooks span {
