@@ -2,6 +2,8 @@
 
 A clean Angular notes app with notebooks, rich text editing, search, sorting, and a trash view. The app uses `db.json` as a local JSON Server database during development.
 
+<img width="1917" height="888" alt="image" src="https://github.com/user-attachments/assets/606d57d4-4d98-4aec-85ff-36ccc2392f7e" />
+
 ## Tech Stack
 
 - Angular 17
