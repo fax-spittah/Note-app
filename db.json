@@ -1,0 +1,77 @@
+{
+  "notebooks": [
+    {
+      "id": "1650",
+      "name": "My notebook",
+      "img": "../../assets/images/notebook.jpg",
+      "time": "2024-05-25T20:12:06.915Z",
+      "notecount": 0
+    },
+    {
+      "id": "2739",
+      "name": "New notebook",
+      "img": "../../assets/images/notebook.jpg",
+      "time": "2025-09-21T20:28:01.528Z",
+      "notecount": 0
+    },
+    {
+      "id": "1373",
+      "name": "New notebook",
+      "img": "../../assets/images/notebook.jpg",
+      "time": "2026-06-29T13:09:32.088Z",
+      "notecount": 0
+    }
+  ],
+  "notes": [
+    {
+      "id": "8145",
+      "notebookId": "",
+      "title": "Start",
+      "text": "<p>This is a test not to tes<strong>t this project's functionality</strong></p><p><br></p><p><br></p>",
+      "time": "2026-06-29T13:10:47.879Z",
+      "img": "src/assets/images/allnotes.png"
+    },
+    {
+      "id": "2555",
+      "notebookId": "",
+      "title": "New note",
+      "text": "",
+      "time": "2026-06-29T13:11:09.118Z",
+      "img": "src/assets/images/allnotes.png"
+    }
+  ],
+  "deletedNotes": [
+    {
+      "id": "5408",
+      "title": "New note",
+      "time": "2025-09-21T20:26:48.308Z",
+      "img": "/assets/images/allnotes.png",
+      "type": "note",
+      "text": "<p>This is a test to see if this new<span class=\"ql-font-serif\"> note works as expected</span></p>"
+    },
+    {
+      "id": "5316",
+      "title": "New note",
+      "time": "2025-09-21T20:26:50.425Z",
+      "img": "/assets/images/allnotes.png",
+      "type": "note",
+      "text": "<h1><span style=\"color: rgb(240, 102, 102);\">This </span><span style=\"color: rgb(240, 102, 102);\" class=\"ql-size-large\">is another tr</span><span class=\"ql-size-large\">y to see if this </span><span style=\"background-color: rgb(255, 255, 0);\" class=\"ql-size-large\">also works just to be safe</span></h1>"
+    },
+    {
+      "id": "6977",
+      "title": "Final remarks",
+      "time": "2025-09-21T20:28:22.604Z",
+      "img": "/assets/images/allnotes.png",
+      "type": "note",
+      "text": "<h1>\t\t\t\t\t\t\t\t\t\t\t\t\t\t<u>Final remarks</u></h1><p><br></p><p>\tTesting the functionality of the note application, to see if fully functional. Yeah, it's not too professional but it'll do. <em>Man! why do I feel like this course is worth 6 credits instead of 3?</em> Maybe it's just always my tendency to make things unnecessary harder than they ought to be. Anyways...I'm glad its now over.</p><p><br></p><p><strong class=\"ql-size-large\">Please be nice with the grading :)</strong></p>"
+    },
+    {
+      "id": "9500",
+      "title": "Read me first!",
+      "time": "2025-09-21T20:28:24.584Z",
+      "img": "/assets/images/allnotes.png",
+      "type": "note",
+      "text": "<p>\tPlease visit the below link to find out some cool thing that I found out about angular which really helped me with this project.</p><p>\t<a href=\"https://youtu.be/dQw4w9WgXcQ\" rel=\"noopener noreferrer\" target=\"_blank\">https://youtu.be/dQw4w9WgXcQ</a></p>"
+    }
+  ]
+}

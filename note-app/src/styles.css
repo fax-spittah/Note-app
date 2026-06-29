@@ -1,4 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
-.content{
-    border: 1px solid black;
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+.content {
+  border: 1px solid black;
+}
+
+input,
+select,
+button,
+textarea {
+  max-width: 100%;
 }

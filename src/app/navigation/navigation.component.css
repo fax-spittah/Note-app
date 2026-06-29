@@ -1,0 +1,37 @@
+.navbar{
+    min-height: 45px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 12px;
+    width: 100%;
+}
+
+.container-trui{
+    border-top: 1px solid black;
+    border-right: 1px solid black;
+    border-left: 1px solid black;
+}
+
+img{
+    width: 44px;
+    margin-right: 10px;
+}
+
+.navbar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        font-size: 14px;
+    }
+
+    img {
+        width: 36px;
+        margin-right: 0;
+    }
+}
