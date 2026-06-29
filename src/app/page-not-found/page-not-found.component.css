@@ -1,0 +1,23 @@
+.message{
+    text-align: center;
+    margin: auto;
+    background-color: rgb(232, 232, 232);
+    border-radius: 10px;
+    width: min(520px, 90%);
+    padding: 40px 0px;
+}
+
+.container-trui{
+    border-top: 1px solid black;
+    padding-top: 60px;
+}
+
+h1{
+    font-size: clamp(48px, 16vw, 100px);
+    text-align: center;
+}
+
+img{
+    width: min(200px, 60vw);
+    margin-bottom: 20px;
+}
